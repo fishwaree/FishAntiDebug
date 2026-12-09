@@ -3,4 +3,5 @@ a **header only** library to check for um/km debugging, you shouldn't rely **ONL
 > inspired by https://github.com/ntdlll/ScyllaKilla
 ----
 > ➭ should work on x64 and x86 and it's **windows only!!**
-> ^^ made by @fishware purely for fun </3
+
+> made by @fishware purely for fun </3
