@@ -5,6 +5,11 @@
 
 int main()
 {
-    std::cout << fishantidebug::isDebugging(true);
+    bool isDebugging = fishantidebug::isDebugging(false);
+    if (isDebugging)
+        printf("[!] debugging detected.");
+    else
+        printf("[+] no debugging detected.");
+
     system("pause");
 }
