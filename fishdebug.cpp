@@ -7,9 +7,9 @@ int main()
 {
     bool isDebugging = fishantidebug::isDebugging(false);
     if (isDebugging)
-        printf("[!] debugging detected.");
+        printf("[!] debugging detected.\n");
     else
-        printf("[+] no debugging detected.");
+        printf("[+] no debugging detected.\n");
 
     system("pause");
 }
