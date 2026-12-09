@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.png" alt="banner" width="800">
+  <img src="images/banner.png" alt="banner">
 </p>
 
 a **header only** library to check for um/km debugging, you shouldn't rely **ONLY** on it, because it's not really this reliable and you should check-out other similar projects.<br>
